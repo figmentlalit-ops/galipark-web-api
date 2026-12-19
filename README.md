@@ -31,6 +31,8 @@ npm install && npx expo run:android && npx expo start --dev-client
 
 Put your own Google Maps key in `app/app.json` (it holds `YOUR_GOOGLE_MAPS_API_KEY`, the real key is not in this repo). The app needs a development build, not Expo Go.
 
+
+
 ## Live deployment
 
 - API (Render): https://galipark-api.onrender.com (`/health`, `/api/time`, `/api/slots`)
